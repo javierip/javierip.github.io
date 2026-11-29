@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Javier Iparraguirre, Ph.D.
+# Javier Iparraguirre
 
 <div class="hero" markdown>
 
@@ -20,22 +20,20 @@ hide:
   <span class="exec-badge">Production ML in Healthcare</span>
   <span class="exec-badge">Self-Supervised Video Models (JEPA)</span>
   <span class="exec-badge">Efficient AI on Everyday Hardware</span>
-  <span class="exec-badge">Ph.D. · Fulbright Scholar</span>
+  <span class="exec-badge">PhD · Fulbright Scholar</span>
 </div>
 
 </div>
 
 </div>
 
-I am **Director of Machine Learning** at [Teladoc Health](https://www.teladochealth.com/){:target="_blank"}, where I lead machine learning teams that turn research into reliable, compliant production systems with measurable business and clinical impact.
-
-I am also a **Professor** at [Universidad Tecnológica Nacional, Facultad Regional Bahía Blanca](https://www.frbb.utn.edu.ar/){:target="_blank"} and lead the [BHI-Research](https://bhi-research.github.io/){:target="_blank"} group. Our research focuses on **video understanding, self-supervised learning, and small, efficient models** that run on hardware people already own. I am based in Bahía Blanca, Argentina.
+Javier Iparraguirre directs machine learning at [Teladoc Health](https://www.teladochealth.com/){:target="_blank"} and researches video understanding and efficient, self-supervised models. He is also a professor at [Universidad Tecnológica Nacional, Facultad Regional Bahía Blanca](https://www.frbb.utn.edu.ar/){:target="_blank"}, and a researcher with the [BHI-Research](https://bhi-research.github.io/){:target="_blank"} group. His research interests include multimodal AI, video summarization, small models for everyday hardware, and high-performance computing and optimization. He holds a PhD in Engineering from Universidad Nacional del Sur and an MS in Computer Science from the University of Illinois at Chicago, where he studied as a Fulbright Scholar.
 
 [Leadership](leadership.md){ .md-button .md-button--primary }
 [Research & publications](research.md){ .md-button }
 [Contact](contact.md){ .md-button }
 
-## What I Work On
+## Focus Areas
 
 <div class="kpi-grid">
   <div class="kpi-card">
@@ -62,6 +60,6 @@ I am also a **Professor** at [Universidad Tecnológica Nacional, Facultad Region
 
 ## Education
 
-- **Ph.D. in Engineering**, [Universidad Nacional del Sur](https://www.uns.edu.ar/){:target="_blank"}, 2015
-- **M.S. in Computer Science**, [University of Illinois at Chicago](https://www.uic.edu/){:target="_blank"}, 2007, as a [Fulbright Scholar](https://fulbright.edu.ar/){:target="_blank"}
-- **B.S. in Electrical Engineering**, [Universidad Nacional del Sur](https://www.uns.edu.ar/){:target="_blank"}, 2003
+- **PhD in Engineering**, [Universidad Nacional del Sur](https://www.uns.edu.ar/){:target="_blank"}, 2015
+- **MS in Computer Science**, [University of Illinois at Chicago](https://www.uic.edu/){:target="_blank"}, 2007, as a [Fulbright Scholar](https://fulbright.edu.ar/){:target="_blank"}
+- **BS in Electrical Engineering**, [Universidad Nacional del Sur](https://www.uns.edu.ar/){:target="_blank"}, 2003

@@ -6,10 +6,14 @@ Personal site of Javier Iparraguirre, published at <https://javierip.github.io/>
 
 The site serves **two audiences at once**: academics (researchers, students, collaborators) and industry (executives, recruiters, engineering leaders).
 
+- Write in the **third person**, matching his [alphaXiv bio](https://www.alphaxiv.org/@javier-iparraguirre): use the full name at the start of a page, then "he" / "his" (Spanish: "Javier Iparraguirre dirige…", then "es", "su"). Use "the group" (not "we") for BHI-Research work. Readers are still addressed directly ("podés encontrarlo").
 - Write plainly and factually. Executive framing belongs mainly on the Leadership page; keep the home page balanced.
 - **Never invent or inflate claims.** No made-up metrics (e.g. "10x–50x cheaper"), titles, patents, awards, or "proprietary" labels for open-source work. Only state results that are published (see `docs/research.md`) or that the owner provided.
 - Don't mention unpublished projects or methods unless the owner says they're public.
-- Use "Professor" for the UTN role (not "Adjunct Professor"; in Argentina "Profesor Adjunto" is a different rank).
+- **The alphaXiv bio (home page intro) is the source of truth** for roles and degrees. Keep every page consistent with it:
+  - UTN role: "professor" (lowercase in running text; never "Adjunct Professor", since in Argentina "Profesor Adjunto" is a different rank). Capitalize it only in title lists such as the subtitle or `site_description`.
+  - BHI-Research: he is "a researcher with" the group (Spanish: "investigador del grupo"), not its leader or director.
+  - Degrees: "PhD", "MS", "BS" (no periods). Spanish: "doctor", "magíster".
 
 ## Build and verify
 
@@ -42,6 +46,7 @@ $env:DISABLE_MKDOCS_2_WARNING = "true"; & "$HOME\miniconda3\envs\mkdocs-env\pyth
 | `docs/*.es.md` | Spanish version of each page |
 | `docs/stylesheets/extra.css` | All custom colors and components |
 | `docs/images/` | Logo, favicon, profile photo |
+| `overrides/main.html` | Link-preview tags (Open Graph, X) on every page; schema.org `Person` data on both home pages. Its profile links, employer, and degrees are hard-coded: update them when the pages or `extra.social` change. |
 
 ## Bilingual rules (mkdocs-static-i18n, suffix structure)
 

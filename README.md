@@ -43,6 +43,7 @@ The build may print a long warning about MkDocs 2 and ProperDocs (it comes from 
 AGENTS.md                   # Instructions for AI coding agents (CLAUDE.md imports it)
 mkdocs.yml                  # Site configuration: navigation, theme, analytics, social links
 requirements.txt            # Python dependencies
+overrides/main.html         # Link previews (Open Graph) and search data (schema.org Person)
 docs/
     index.md                # About (home page)
     leadership.md           # Leadership: how I lead teams and core competencies
