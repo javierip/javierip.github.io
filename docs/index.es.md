@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# Javier Iparraguirre, Ph.D.
+# Javier Iparraguirre
 
 <div class="hero" markdown>
 
@@ -27,15 +27,13 @@ hide:
 
 </div>
 
-Soy **Director de Machine Learning** en [Teladoc Health](https://www.teladochealth.com/){:target="_blank"}, donde lidero equipos de machine learning que transforman la investigación en sistemas de producción confiables, que cumplen con las regulaciones y tienen un impacto medible en el negocio y en la atención clínica.
-
-También soy **Profesor** en la [Universidad Tecnológica Nacional, Facultad Regional Bahía Blanca](https://www.frbb.utn.edu.ar/){:target="_blank"} y dirijo el grupo [BHI-Research](https://bhi-research.github.io/){:target="_blank"}. Nuestra investigación se centra en la **comprensión de video, el aprendizaje autosupervisado y los modelos pequeños y eficientes** que funcionan en el hardware que la gente ya tiene. Vivo en Bahía Blanca, Argentina.
+Javier Iparraguirre dirige el área de machine learning en [Teladoc Health](https://www.teladochealth.com/){:target="_blank"} e investiga la comprensión de video y los modelos eficientes y autosupervisados. También es profesor en la [Universidad Tecnológica Nacional, Facultad Regional Bahía Blanca](https://www.frbb.utn.edu.ar/){:target="_blank"} e investigador del grupo [BHI-Research](https://bhi-research.github.io/){:target="_blank"}. Sus intereses de investigación incluyen la IA multimodal, el resumen de video, los modelos pequeños para hardware de uso cotidiano, y la computación de alto rendimiento y la optimización. Es doctor en Ingeniería por la Universidad Nacional del Sur y magíster en Ciencias de la Computación por la University of Illinois at Chicago, donde estudió como becario Fulbright.
 
 [Liderazgo](leadership.md){ .md-button .md-button--primary }
 [Investigación y publicaciones](research.md){ .md-button }
 [Contacto](contact.md){ .md-button }
 
-## En Qué Trabajo
+## Áreas de Trabajo
 
 <div class="kpi-grid">
   <div class="kpi-card">
@@ -63,5 +61,5 @@ También soy **Profesor** en la [Universidad Tecnológica Nacional, Facultad Reg
 ## Formación
 
 - **Doctor en Ingeniería**, [Universidad Nacional del Sur](https://www.uns.edu.ar/){:target="_blank"}, 2015
-- **Máster en Ciencias de la Computación**, [University of Illinois at Chicago](https://www.uic.edu/){:target="_blank"}, 2007, como [becario Fulbright](https://fulbright.edu.ar/){:target="_blank"}
+- **Magíster en Ciencias de la Computación**, [University of Illinois at Chicago](https://www.uic.edu/){:target="_blank"}, 2007, como [becario Fulbright](https://fulbright.edu.ar/){:target="_blank"}
 - **Ingeniero Electricista**, [Universidad Nacional del Sur](https://www.uns.edu.ar/){:target="_blank"}, 2003

@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {#- The 404 page has no page object, so it gets no preview tags -#}
+  {%- if page %}
+  {#- Link previews on LinkedIn, X, WhatsApp, Slack, etc. (Open Graph / X cards) -#}
+  {%- set site = "https://javierip.github.io/" -%}
+  {%- set og_image = site ~ "images/javier-iparraguirre.jpg" -%}
+  {#- is_homepage is false for the Spanish home page (es/), so check its URL too -#}
+  {%- set is_home = page.is_homepage or page.url == "es/" -%}
+  {%- if is_home -%}
+    {%- set og_title = config.site_name -%}
+  {%- else -%}
+    {%- set og_title = page.title ~ " - " ~ config.site_name -%}
+  {%- endif -%}
+  {%- set og_description = page.meta.description or config.site_description -%}
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="{{ config.site_name | e }}">
+  <meta property="og:title" content="{{ og_title | striptags | e }}">
+  <meta property="og:description" content="{{ og_description | e }}">
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ og_image }}">
+  <meta property="og:image:alt" content="Javier Iparraguirre">
+  <meta property="og:locale" content="{{ 'es_AR' if config.theme.language == 'es' else 'en_US' }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@javieripa">
+  <meta name="twitter:title" content="{{ og_title | striptags | e }}">
+  <meta name="twitter:description" content="{{ og_description | e }}">
+  <meta name="twitter:image" content="{{ og_image }}">
+
+  {#- Search data: tells search engines these profiles belong to the same person.
+      Keep the links in sync with extra.social in mkdocs.yml and docs/contact.md. -#}
+  {%- if is_home %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Javier Iparraguirre",
+    "url": "{{ site }}",
+    "image": "{{ og_image }}",
+    "jobTitle": "Director of Machine Learning",
+    "worksFor": {"@type": "Organization", "name": "Teladoc Health", "url": "https://www.teladochealth.com/"},
+    "affiliation": [
+      {"@type": "CollegeOrUniversity", "name": "Universidad Tecnológica Nacional, Facultad Regional Bahía Blanca", "url": "https://www.frbb.utn.edu.ar/"},
+      {"@type": "ResearchOrganization", "name": "BHI-Research", "url": "https://bhi-research.github.io/"}
+    ],
+    "alumniOf": [
+      {"@type": "CollegeOrUniversity", "name": "Universidad Nacional del Sur", "url": "https://www.uns.edu.ar/"},
+      {"@type": "CollegeOrUniversity", "name": "University of Illinois at Chicago", "url": "https://www.uic.edu/"}
+    ],
+    "award": "Fulbright Scholarship",
+    "homeLocation": {"@type": "Place", "name": "Bahía Blanca, Argentina"},
+    "knowsAbout": ["Machine learning", "Video understanding", "Self-supervised learning", "Multimodal AI", "Video summarization", "Small models for everyday hardware", "High-performance computing", "Optimization"],
+    "sameAs": [
+      "https://www.linkedin.com/in/jiparraguirre/",
+      "https://scholar.google.com/citations?user=PNNFrAQAAAAJ",
+      "https://www.alphaxiv.org/@javier-iparraguirre",
+      "https://github.com/javierip",
+      "https://x.com/javieripa"
+    ]
+  }
+  </script>
+  {%- endif %}
+  {%- endif %}
+{% endblock %}
